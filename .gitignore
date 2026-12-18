@@ -1,0 +1,23 @@
+# Android / Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+build/
+.gradle/
+local.properties
+.idea/
+*.iml
+
+# Game data (must be downloaded separately from official Wildfire Games releases)
+public.zip
+mod.zip
+*.tar.xz
+*.tar.gz
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+<object name="mt_build_bar" type="image" size="50%-86 100%-264 50%+86 100%-212" sprite="color:0 0 0 0" hidden="true" z="15">
+
+  <object name="mt_build_cancel"
+    type="button"
+    size="4 2 52 50"
+    sprite="stretched:session/mobile_touch/btn_cancel.png"
+    sprite_over="stretched:session/mobile_touch/btn_cancel.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Batal Bangun"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+  <object name="mt_build_rotate"
+    type="button"
+    size="62 2 110 50"
+    sprite="stretched:session/mobile_touch/btn_rotate.png"
+    sprite_over="stretched:session/mobile_touch/btn_rotate.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Putar Bangunan"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+  <object name="mt_build_confirm"
+    type="button"
+    size="120 2 168 50"
+    sprite="stretched:session/mobile_touch/btn_confirm.png"
+    sprite_over="stretched:session/mobile_touch/btn_confirm.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Letakkan Bangunan"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+</object>

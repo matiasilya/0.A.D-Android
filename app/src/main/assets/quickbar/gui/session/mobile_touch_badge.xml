@@ -1,0 +1,12 @@
+<object name="mt_box_badge"
+  type="text"
+  size="50%-76 80 50%+76 104"
+  sprite="sessionOverlayBackground"
+  font="sans-bold-12"
+  textcolor="242 214 136"
+  text_align="center"
+  text_valign="center"
+  ghost="true"
+  hidden="true"
+  z="15"
+>Box Select</object>

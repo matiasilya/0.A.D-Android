@@ -1,0 +1,24 @@
+<object name="mt_side_bar" type="image" size="100%-78 50%-72 100%-10 50%+72" sprite="color:0 0 0 0" z="15">
+
+  <object name="mt_box_btn"
+    type="button"
+    size="4 4 64 64"
+    sprite="stretched:session/mobile_touch/btn_box.png"
+    sprite_over="stretched:session/mobile_touch/btn_box.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Mode Kotak Seleksi"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+  <object name="mt_deselect_btn"
+    type="button"
+    size="4 76 64 136"
+    sprite="stretched:session/mobile_touch/btn_deselect.png"
+    sprite_over="stretched:session/mobile_touch/btn_deselect.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Lepas Pilihan"
+    hidden="true"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+</object>

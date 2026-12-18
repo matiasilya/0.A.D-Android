@@ -1,0 +1,33 @@
+<object name="mt_cam_bar" type="image" size="100%-156 52 100%-10 98" sprite="color:0 0 0 0" z="15">
+
+  <object name="mt_cam_rot_left"
+    type="button"
+    size="2 2 46 46"
+    sprite="stretched:session/mobile_touch/btn_cam_left.png"
+    sprite_over="stretched:session/mobile_touch/btn_cam_left.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Putar Kamera Kiri (Tahan untuk putar halus)"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+  <object name="mt_cam_rot_reset"
+    type="button"
+    size="51 2 95 46"
+    sprite="stretched:session/mobile_touch/btn_cam_reset.png"
+    sprite_over="stretched:session/mobile_touch/btn_cam_reset.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Reset Arah Kamera (Utara)"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+  <object name="mt_cam_rot_right"
+    type="button"
+    size="100 2 144 46"
+    sprite="stretched:session/mobile_touch/btn_cam_right.png"
+    sprite_over="stretched:session/mobile_touch/btn_cam_right.png"
+    tooltip_style="sessionToolTip"
+    tooltip="Putar Kamera Kanan (Tahan untuk putar halus)"
+    sound_pressed="audio/interface/ui/ui_button_click.ogg"
+  />
+
+</object>
